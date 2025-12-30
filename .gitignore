@@ -28,3 +28,6 @@ rte/XYG_Runtime.depend
 test/log.txt
 .vscode/*
 test/ignore.nut
+# pixi environments
+.pixi/*
+!.pixi/config.toml
